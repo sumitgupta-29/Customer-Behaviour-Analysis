@@ -16,11 +16,9 @@ Python (Pandas, NumPy), SQL (MySQL), Power BI
 - Applied RFM analysis over 12 months to create 4 customer segments.
 - Built 5 Power BI dashboards (segmentation, regional sales, repeat purchases).
 
-## Key finding
 
-15% of customers contributed 42% of total revenue.
 
-## Folder structure
+## PowerBI Dashboard
 ![Power BI Dashboard](powerbi_dashboard.png.png)
 
 
