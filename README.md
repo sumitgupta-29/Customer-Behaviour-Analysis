@@ -24,4 +24,5 @@ Python (Pandas, NumPy), SQL (MySQL), Power BI
 
 - `notebooks/`: Python cleaning and EDA notebook
 - `sql/`: SQL queries
-- `![Power BI Dashboard](powerbi_dashboard.png)`: Power BI screenshots
+- `dashboard/`: ![Power BI Dashboard]
+ (powerbi_dashboard.png)
