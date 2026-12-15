@@ -10,7 +10,7 @@ Python (Pandas, NumPy), SQL (MySQL), Power BI
 
 ## What I did
 
-- Cleaned and pre-processed 50,000+ customer transaction records.
+- Cleaned and pre-processed , customer transaction records.
 - Wrote 20+ SQL queries to extract, filter and aggregate data.
 - Performed EDA to find 8 behavioural patterns (purchase frequency, average order value, churn indicators).
 - Applied RFM analysis over 12 months to create 4 customer segments.
