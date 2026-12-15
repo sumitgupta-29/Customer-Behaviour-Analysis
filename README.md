@@ -1,4 +1,4 @@
-Is code block me andar ek aur code block (` ```excel `) hai, isliye copy karte waqt ho sakta hai ki chat me wo tut jaye. Agar aisa ho, to bas Excel formula wali 3 lines (` ```excel ` se ` ``` ` tak) alag se likh do.
+
 
 **2. Customer-Behaviour-Analysis**
 
