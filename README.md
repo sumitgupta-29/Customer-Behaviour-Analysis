@@ -21,6 +21,7 @@ Python (Pandas, NumPy), SQL (MySQL), Power BI
 15% of customers contributed 42% of total revenue.
 
 ## Folder structure
+![Power BI Dashboard](powerbi_dashboard.png.png)
 
 - `notebooks/`: Python cleaning and EDA notebook
 - `sql/`: SQL queries
