@@ -23,6 +23,4 @@ Python (Pandas, NumPy), SQL (MySQL), Power BI
 ## Folder structure
 ![Power BI Dashboard](powerbi_dashboard.png.png)
 
-- `notebooks/`: Python cleaning and EDA notebook
-- `sql/`: SQL queries
-- `dashboard/`: power bi ss
+
