@@ -1,8 +1,3 @@
-
-
-**2. Customer-Behaviour-Analysis**
-
-```markdown
 # Customer Behaviour Analysis
 
 ## Problem
