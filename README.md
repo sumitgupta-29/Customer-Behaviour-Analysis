@@ -21,5 +21,5 @@ Python (Pandas, NumPy), SQL (MySQL), Power BI
 ## PowerBI Dashboard
 ![Power BI Dashboard](powerbi_dashboard.png.png)
 
-Total revenue: 233K from 3,900 customers. Clothing was the top category by revenue (104K).
+Total revenue: 233K from 3,900 customers. Clothing was the top category by revenue (104K). 
 
